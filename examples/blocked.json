@@ -1,0 +1,12 @@
+{
+  "model": "demo-frontier-model",
+  "training_finished": "2026-03-01",
+  "today": "2026-03-06",
+  "waiting_days": 14,
+  "max_capabilities_share_percent": 40,
+  "work_items": [
+    {"name": "red-team evaluations", "category": "safety", "compute_share_percent": 55},
+    {"name": "coding benchmark push", "category": "capabilities", "compute_share_percent": 25},
+    {"name": "internal tooling", "category": "other", "compute_share_percent": 10}
+  ]
+}
