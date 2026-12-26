@@ -1,0 +1,12 @@
+{
+  "model": "demo-frontier-model",
+  "training_finished": "2026-03-01",
+  "today": "2026-03-06",
+  "waiting_days": 14,
+  "max_capabilities_share_percent": 40,
+  "work_items": [
+    {"name": "red-team evaluations", "category": "safety", "compute_share_percent": 60},
+    {"name": "interpretability probes", "category": "safety", "compute_share_percent": 30},
+    {"name": "internal tooling", "category": "other", "compute_share_percent": 10}
+  ]
+}
